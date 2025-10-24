@@ -1,0 +1,41 @@
+
+1. dnf: مدیر بسته پیشرفته برای نصب و مدیریت بسته‌ها.
+      sudo dnf install package_name
+   
+
+2. dnf groupinstall: نصب گروهی از بسته‌ها.
+      sudo dnf groupinstall "Development Tools"
+   
+
+3. dnf module: مدیریت ماژول‌ها برای نصب نسخه‌های مختلف بسته‌ها.
+      sudo dnf module enable module_name
+   
+
+4. systemctl: برای مدیریت سرویس‌ها و واحدهای سیستم.
+      sudo systemctl enable service_name
+   
+
+5. firewall-cmd: برای مدیریت فایروال در اسلکور.
+      sudo firewall-cmd --permanent --add-port=80/tcp
+   sudo firewall-cmd --reload
+   
+
+6. timedatectl: برای مدیریت زمان و تاریخ سیستم.
+      timedatectl set-timezone America/New_York
+   
+
+7. hostnamectl: برای تنظیم نام میزبان سیستم.
+      sudo hostnamectl set-hostname new-hostname
+   
+
+8. useradd: برای اضافه کردن کاربران جدید.
+      sudo useradd username
+   
+
+9. passwd: برای تغییر رمز عبور کاربران.
+      sudo passwd username
+   
+
+10. yum-utils: مجموعه‌ای از ابزارها برای مدیریت بسته‌ها (اگرچه بیشتر در RHEL و CentOS شناخته شده است، اما ممکن است در اسلکور نیز استفاده شود).
+        sudo dnf install yum-utils
+    
